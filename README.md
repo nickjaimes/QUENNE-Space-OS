@@ -152,3 +152,14 @@ it does so with intelligence, safety, and responsibility.
 
 This platform is not about rockets.
 It is about how cognition itself should operate beyond Earth.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. TECHNICAL ARCHITECTURE`
+2. `2. TECHNICAL SPECIFICATION`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
+6. `6. TECHNICAL DEEP DIVE: QUANTUM NAVIGATION SYSTEM`
